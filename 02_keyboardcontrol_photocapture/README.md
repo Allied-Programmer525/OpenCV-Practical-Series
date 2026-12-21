@@ -38,13 +38,13 @@ PhotoCapture/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/Allied-Programmer525/opencv-practical-series.git
+git clone https://github.com/Allied-Programmer525/OpenCV-Practical-Series.git
 ```
 
 **2. Navigate to the project folder**
 
 ```bash
-cd opencv-practical-series/HandGesturePhotoCapture
+cd OpenCV-Practical-Series/HandGesturePhotoCapture
 ```
 
 **3. Create a virtual environment**
