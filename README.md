@@ -19,10 +19,20 @@ This repository documents my journey of learning OpenCV through practical implem
 opencv-practicals/
 │
 ├── 01_camera_viewer/
-├── 02_face_detection/
-├── 03_image_processing/
-├── 04_hand_gesture_detection/
-├── 05_motion_detection/
+├── 02_capture_photo_using_keyboard/
+├── 03_convert_live_camera_to_grey_scale/
+├── 04_draw_shapes_on_live_video/
+├── 05_blur_live_camera/
+├── 06_edge_detection/
+├── 07_live_face_detection/
+├── 08_blur_live_camera/
+├── 09_display_21_hand_landmarks/
+├── 10_finger_counting/
+├── 11_detect_open_palm_and_fist/
+├── 12_detect_peace_sign/
+├── 13_webcam_using_gestures/
+├── 14_start_countdown_using_handgesture/
+├── 15_capture_photograph_using_hand_gesture/
 │
 ├── README.md
 ├── requirements.txt
