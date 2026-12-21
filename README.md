@@ -25,7 +25,7 @@ opencv-practicals/
 ├── 05_blur_live_camera/
 ├── 06_edge_detection/
 ├── 07_live_face_detection/
-├── 08_blur_live_camera/
+├── 08_detect_a_hand/
 ├── 09_display_21_hand_landmarks/
 ├── 10_finger_counting/
 ├── 11_detect_open_palm_and_fist/
