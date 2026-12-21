@@ -1,0 +1,58 @@
+-> Open CV stands for Open Source Computer Vision library.
+-> This library is used for :: 
+- Image processing.
+- Video processing.
+- Face detection.
+- Object detection.
+- Camera access.
+- Computer vision applications.
+
+----- functions -----
+
+1. VideoCapture(index)
+-> This function can also open a video file
+-> It creates a video capture object to access camera or video source.
+-> Eg : camera = VideoCapture(0)
+- camera = variable
+- cv2 = openCV module
+- VideoCapture = Functio/Class constructor for video capture
+- 0 = Default camera index
+-> Eg : cv2.VideoCapture(0)  # First camera
+-> Eg : cv2.VideoCapture(1)  # Second camera
+
+2. camera.isOpened()
+-> To check if camera is opened or not.
+-> Eg : If not camera.isOpened:
+
+3. success , frame = camera.read()
+-> camera,read() = retrieves next frame from camera
+-> success = whether frame reading was successfull
+-> frame = the actual image or the frame
+- frame == One indiviual image captured by camera
+- video == sequence of multiple frames displayed rapidly
+
+4. if not success:
+    print("Cannot read camera")
+    break
+-> Check if camera successfully returned a frame.
+
+5. cv2.imshow("My Live Camera", frame)
+-> imshow() = Displays image in a seperate window
+-> syntax = cv2.imshow(window_name, image)
+
+6. if cv2.waitKey(1) & 0xFF == ord('q'):
+    break
+-> A. cv2.waitKey(1)
+-> Waits for a keyboard event for approximately 1 millisecond and returns the pressed key's code, or -1 if no key was pressed.
+-> It also allows OpenCV to process window events and refresh the display.
+
+-> B. ord('q')
+-> ord() is a built-in Python function.
+-> It returns the Unicode number of a character.
+
+7. camera.release()
+-> It releases the camera capture resource.
+-> When the program finishes, we should release the webcam so other applications can use it
+
+8. cv2.destroyAllWindows()
+-> It closes all windows created by OpenCV.
